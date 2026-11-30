@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", "module": "CommonJS", "strict": true,
+    "rootDir": ".", "outDir": "../../.build/typescript",
+    "lib": ["ES2022", "DOM"], "types": [], "noEmitOnError": true,
+    "ignoreDeprecations": "6.0"
+  },
+  "include": ["pipeline.ts", "pipeline.test.ts"]
+}

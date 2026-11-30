@@ -1,0 +1,6 @@
+{
+  "fixture-unit-oneshot": {"ActiveState": "active", "SubState": "exited"},
+  "fixture-unit-inactive": {"ActiveState": "inactive", "SubState": "dead"},
+  "fixture-unit-failed": {"ActiveState": "failed", "SubState": "failed"},
+  "fixture-unit-template": {"SubState": "template"}
+}

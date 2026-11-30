@@ -1,0 +1,111 @@
+{
+  "synthetic_fixture": true,
+  "viewer": {
+    "result": "PASS",
+    "synthetic_fixture": true,
+    "maps": {
+      "learning": {
+        "nodes": 8,
+        "edges": 8
+      },
+      "devops": {
+        "nodes": 16,
+        "edges": 15
+      }
+    },
+    "search": {
+      "ids": [
+        "go-worker"
+      ],
+      "title": "Go summary worker"
+    },
+    "modes": [
+      {
+        "mode": "2d",
+        "ids": [
+          "sql-store"
+        ],
+        "title": "SQL practice database",
+        "cameraControlVisible": false
+      },
+      {
+        "mode": "3d",
+        "ids": [
+          "sql-store"
+        ],
+        "title": "SQL practice database",
+        "cameraControlVisible": true
+      },
+      {
+        "mode": "2d",
+        "ids": [
+          "sql-store"
+        ],
+        "title": "SQL practice database",
+        "cameraControlVisible": false
+      }
+    ],
+    "page_errors": 0,
+    "http_requests": 0
+  },
+  "offline_collector": {
+    "observed": {
+      "counts": {
+        "docker": 4,
+        "systemd": 4
+      },
+      "nodes": {
+        "fixture-container-missing": {
+          "label": "Not listed",
+          "source": "docker",
+          "state": "removed",
+          "tone": "neutral"
+        },
+        "fixture-container-running": {
+          "label": "Running",
+          "source": "docker",
+          "state": "running",
+          "tone": "good"
+        },
+        "fixture-container-stopped": {
+          "label": "Stopped",
+          "source": "docker",
+          "state": "exited",
+          "tone": "neutral"
+        },
+        "fixture-container-unhealthy": {
+          "label": "Unhealthy",
+          "source": "docker",
+          "state": "unhealthy",
+          "tone": "bad"
+        },
+        "fixture-unit-failed": {
+          "label": "Failed",
+          "source": "systemd",
+          "state": "failed",
+          "tone": "bad"
+        },
+        "fixture-unit-inactive": {
+          "label": "Inactive",
+          "source": "systemd",
+          "state": "inactive",
+          "tone": "neutral"
+        },
+        "fixture-unit-oneshot": {
+          "label": "Active (exited)",
+          "source": "systemd",
+          "state": "active",
+          "tone": "neutral"
+        },
+        "fixture-unit-template": {
+          "label": "Template",
+          "source": "systemd",
+          "state": "unknown",
+          "tone": "neutral"
+        }
+      }
+    },
+    "result": "PASS",
+    "synthetic_fixture": true
+  }
+}

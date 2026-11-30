@@ -1,0 +1,16 @@
+{
+  "maps": {
+    "learning": {"nodes": 8, "edges": 8},
+    "devops": {"nodes": 16, "edges": 15}
+  },
+  "search": {
+    "query": "Go summary worker",
+    "ids": ["go-worker"],
+    "title": "Go summary worker"
+  },
+  "filter": {
+    "type": "database",
+    "ids": ["sql-store"],
+    "title": "SQL practice database"
+  }
+}

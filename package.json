@@ -1,0 +1,13 @@
+{
+  "name": "learning-system-explorer",
+  "version": "1.0.0",
+  "license": "Apache-2.0",
+  "private": true,
+  "description": "Static educational graph viewer with fictional fixtures",
+  "scripts": {
+    "test": "node --test --test-isolation=none tests/*.test.cjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

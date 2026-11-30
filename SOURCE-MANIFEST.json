@@ -1,0 +1,263 @@
+{
+  "project": "Learning System Explorer",
+  "edition": "seeded-viewer-and-offline-collector-apache-release-candidate",
+  "algorithm": "SHA-256",
+  "self_excluded": true,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 66,
+      "sha256": "f79ae855e20c02e5f11752d9f80bb752eb90487f534c1608262cc02637395e59"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "LICENSING.md",
+      "bytes": 1167,
+      "sha256": "75f942707e87dda519286ac7b7896a0feadc146dcc4021907613e8b9844403dc"
+    },
+    {
+      "path": "LICENSING.txt",
+      "bytes": 1167,
+      "sha256": "75f942707e87dda519286ac7b7896a0feadc146dcc4021907613e8b9844403dc"
+    },
+    {
+      "path": "METHODS.md",
+      "bytes": 3006,
+      "sha256": "d07dc4896d30875d2eb33c969e3de9eb7f2466fa24e03e4bc02f6d86890168c1"
+    },
+    {
+      "path": "METHODS.txt",
+      "bytes": 3006,
+      "sha256": "d07dc4896d30875d2eb33c969e3de9eb7f2466fa24e03e4bc02f6d86890168c1"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 423,
+      "sha256": "02b1b2a88450150f86cc2c1e7f0a11316adfedfa4b886281e40e9b27cc5676de"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "bytes": 915,
+      "sha256": "97e12723acb8ff4aa31b268999355f70885de3b75c5d08341642edf490bf9fe0"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1752,
+      "sha256": "138b0a1536b67243b21e14e2beb4744e34a2e8029a8a6fd2433d9229b7cc198b"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 1752,
+      "sha256": "138b0a1536b67243b21e14e2beb4744e34a2e8029a8a6fd2433d9229b7cc198b"
+    },
+    {
+      "path": "collector/normalization.py",
+      "bytes": 2356,
+      "sha256": "1ddd794574dfb0a3d146111a709e136d57ffd7c3e38196c842d26576fce775a5"
+    },
+    {
+      "path": "collector/replay.py",
+      "bytes": 1483,
+      "sha256": "f4f81e291e72d6fc1de51c0f5d5c3916cce9509e37b4d1db262b2a5b43588196"
+    },
+    {
+      "path": "dist/app.js",
+      "bytes": 23470,
+      "sha256": "824850ac9f33432f47136e8867345553358fc14c07879a20269109a0195c0c22"
+    },
+    {
+      "path": "dist/fixture-data.js",
+      "bytes": 28278,
+      "sha256": "d94c62a7d1dee73c7d33c225f118da1e47d017297096d5f62eb0189b2a4bcd34"
+    },
+    {
+      "path": "dist/index.html",
+      "bytes": 11471,
+      "sha256": "4b5f97437d96920c4bf5ff6d869616b1f8821c4bfb593f3bb1598bb60f87d411"
+    },
+    {
+      "path": "dist/model.js",
+      "bytes": 12427,
+      "sha256": "10181e0c5fc50d40fffd96800d5c28ed19458a9c6e151053badae0a27f78173c"
+    },
+    {
+      "path": "dist/status.js",
+      "bytes": 4807,
+      "sha256": "4a73247239cff25360fb9856b5618d42d875b914eae2c77d60cac7bcb0bb224c"
+    },
+    {
+      "path": "dist/styles.css",
+      "bytes": 12933,
+      "sha256": "42213e9facc628d3b1a01261fd99d75147d9b804fd1073974857e6ca9fe307f6"
+    },
+    {
+      "path": "documents/LEARNING-GUIDE.md",
+      "bytes": 868,
+      "sha256": "45fd19f8f3ab85e0d2be09cf08f010a7a78bb80a6cfddcbdfeb8f24e12882c99"
+    },
+    {
+      "path": "documents/fixture-results.json",
+      "bytes": 2468,
+      "sha256": "ebd38b50f77ec27fb21c37db7ff55742666f220b10a72240dd8bac3a125af8bd"
+    },
+    {
+      "path": "examples/go/go.mod",
+      "bytes": 57,
+      "sha256": "beaf57dcd9324be459e1873ecde54c6373a11a7a66d4a958f73275166f6a606d"
+    },
+    {
+      "path": "examples/go/main.go",
+      "bytes": 819,
+      "sha256": "9cf75e6ceff14c17cf300e6b0270e2e8c53095bd652125e717f45c698e4d02dd"
+    },
+    {
+      "path": "examples/go/main_test.go",
+      "bytes": 833,
+      "sha256": "22767338970575d6b6533a61f9c8752523da4bac7b791c5ffb7c0a2f8e1fb256"
+    },
+    {
+      "path": "examples/java/OrderSummary.java",
+      "bytes": 741,
+      "sha256": "c50709f59aea1506e062d41e9d45c8ddf37b0ce584e12515d17ad0359b653c88"
+    },
+    {
+      "path": "examples/java/OrderSummaryTest.java",
+      "bytes": 992,
+      "sha256": "ec469fd7489f01c9ec70291699214cce62304cafc0e7a2c85e0f2735fd9aedc1"
+    },
+    {
+      "path": "examples/react/OrderCard.tsx",
+      "bytes": 503,
+      "sha256": "f4280f93d5a396de2a5e58dc60fa75ca75033ac04d33b38c33b840d67d365bd6"
+    },
+    {
+      "path": "examples/react/README.md",
+      "bytes": 631,
+      "sha256": "92b67f1576c2a37a736c2db0bf91e1d08d76c5a0e30ccc72b9714058d6ef60bf"
+    },
+    {
+      "path": "examples/spring/pom.xml",
+      "bytes": 1042,
+      "sha256": "d44eedf7c91ce7c442be28fff8f8da034ff44883887105aff3b0b13859bb9f8f"
+    },
+    {
+      "path": "examples/spring/src/main/java/learn/LearningApplication.java",
+      "bytes": 824,
+      "sha256": "accdb22a030d02f451590c47014850b961bb6c73c34cf8af4f3957f93dd2c033"
+    },
+    {
+      "path": "examples/spring/src/main/java/learn/OrderService.java",
+      "bytes": 546,
+      "sha256": "3b795b00be3692ca0d2a0f371d3579f5b9d9714426469ac3dda5444c8717bd5a"
+    },
+    {
+      "path": "examples/spring/src/test/java/learn/OrderServiceTest.java",
+      "bytes": 990,
+      "sha256": "e83e53966dd2e3d6136c19d04277d39fe454dca1f3300d2518623738d3be0b69"
+    },
+    {
+      "path": "examples/sql/orders.sql",
+      "bytes": 506,
+      "sha256": "ef7ed6cea09695a8b1d8ee9be71794041b6187bfafca1cbc8f17fa72ccd6a1e1"
+    },
+    {
+      "path": "examples/sql/test_sql.py",
+      "bytes": 1611,
+      "sha256": "e417cc278417d0461daf9e0715027f9ee7118ec2d33313ad21288a30a6746efd"
+    },
+    {
+      "path": "examples/typescript/pipeline.test.ts",
+      "bytes": 1038,
+      "sha256": "0492e9e2340f74caa0ccd3d37882d62f26ab35876a560ac0ae8e7324994d74fd"
+    },
+    {
+      "path": "examples/typescript/pipeline.ts",
+      "bytes": 1103,
+      "sha256": "2403fcf0d9012e1aa4d2bf9251596f7822ee0127cf30b67c361644fc89e71d8a"
+    },
+    {
+      "path": "examples/typescript/tsconfig.json",
+      "bytes": 298,
+      "sha256": "f317db7645e284111a09460f5e713235926f65073df1e2ef1c4595575e5c8337"
+    },
+    {
+      "path": "package.json",
+      "bytes": 309,
+      "sha256": "59296107018effdf7078aede5fc4cf13f7a806b5950468725d1006fbf9fe7921"
+    },
+    {
+      "path": "scripts/preview.mjs",
+      "bytes": 2514,
+      "sha256": "92e597541b86ba282670a8de72b8f3ea13e892a72b8efa78f96fa300a4209cfe"
+    },
+    {
+      "path": "tests/3d.test.cjs",
+      "bytes": 4977,
+      "sha256": "fae1b039a8e97084cdde973aa96af8720f423e01f6a4cc4fd8a7ae0959a28e2d"
+    },
+    {
+      "path": "tests/app-state.test.cjs",
+      "bytes": 7206,
+      "sha256": "be7713558141c2631a7da11fddbafa16d5736a19a08d7091b50c0f0bede172ab"
+    },
+    {
+      "path": "tests/fixtures/collector/expected.json",
+      "bytes": 963,
+      "sha256": "45c1fd8299483957e9e8277d5a27efd54096a7f0d62f1681a0b431dce0fd28ff"
+    },
+    {
+      "path": "tests/fixtures/collector/fictional-project/observations/docker.json",
+      "bytes": 260,
+      "sha256": "e2e1898292818456a5cc62a19dc73ba74575ec662240749ec3f96bb0c9c95d62"
+    },
+    {
+      "path": "tests/fixtures/collector/fictional-project/observations/systemd.json",
+      "bytes": 281,
+      "sha256": "efdbb9aeddc480099d5abd0f821ab78d29c5dbbec164936cc8d0825f0621bab6"
+    },
+    {
+      "path": "tests/fixtures/viewer-expected.json",
+      "bytes": 321,
+      "sha256": "ea037feaabcc1fda29da8e11bca9193c3f1e9af071534b316e03c04ae3784f1b"
+    },
+    {
+      "path": "tests/gesture-regression.test.cjs",
+      "bytes": 4547,
+      "sha256": "20a81e5151557c3129ea4cdda2365e229980e9c9a02e9f2ade68d38469985d63"
+    },
+    {
+      "path": "tests/helpers/dom.cjs",
+      "bytes": 4651,
+      "sha256": "6f8280b4d647b7df68078a024683c4964841a7fc7f68e340dcb45fdc56b8d051"
+    },
+    {
+      "path": "tests/label-spacing.test.cjs",
+      "bytes": 4239,
+      "sha256": "d25cad0149305f83f0176dfa760544123a107e35316f5bf4e5fdfb2720e3c52d"
+    },
+    {
+      "path": "tests/model.test.cjs",
+      "bytes": 5072,
+      "sha256": "a1f70ce55a536adda2df2cbd1dbc0c561d5365a3a100ac1f338696be2824dea5"
+    },
+    {
+      "path": "tests/preview.test.cjs",
+      "bytes": 1814,
+      "sha256": "08ad321c0f073044fbccd4ee5d4d56762b3284d8a4cc624ea9b3a9170fd7aeb9"
+    },
+    {
+      "path": "tests/seeded-viewer.test.cjs",
+      "bytes": 1238,
+      "sha256": "748d68db46dc009a64312cee730d3720668b39bd870bead4c3b548ea65d8f66c"
+    },
+    {
+      "path": "tests/startup-regression.test.cjs",
+      "bytes": 1517,
+      "sha256": "97f65ec93fd9095139fe5e7ba2d3b4e5fff334255b9883c136fb8004703ae2d9"
+    }
+  ]
+}

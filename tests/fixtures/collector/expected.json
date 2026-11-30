@@ -1,0 +1,13 @@
+{
+  "counts": {"docker": 4, "systemd": 4},
+  "nodes": {
+    "fixture-container-running": {"source": "docker", "state": "running", "label": "Running", "tone": "good"},
+    "fixture-container-unhealthy": {"source": "docker", "state": "unhealthy", "label": "Unhealthy", "tone": "bad"},
+    "fixture-container-stopped": {"source": "docker", "state": "exited", "label": "Stopped", "tone": "neutral"},
+    "fixture-container-missing": {"source": "docker", "state": "removed", "label": "Not listed", "tone": "neutral"},
+    "fixture-unit-oneshot": {"source": "systemd", "state": "active", "label": "Active (exited)", "tone": "neutral"},
+    "fixture-unit-inactive": {"source": "systemd", "state": "inactive", "label": "Inactive", "tone": "neutral"},
+    "fixture-unit-failed": {"source": "systemd", "state": "failed", "label": "Failed", "tone": "bad"},
+    "fixture-unit-template": {"source": "systemd", "state": "unknown", "label": "Template", "tone": "neutral"}
+  }
+}

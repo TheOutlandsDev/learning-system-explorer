@@ -1,0 +1,6 @@
+{
+  "fixture-container-running": {"state": "running", "health": null},
+  "fixture-container-unhealthy": {"state": "running", "health": "unhealthy"},
+  "fixture-container-stopped": {"state": "exited", "health": "healthy"},
+  "fixture-container-missing": null
+}

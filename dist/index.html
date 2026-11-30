@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'none'; font-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Learning System Explorer · educational fixtures</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="model.js"></script>
+  <script defer src="fixture-data.js"></script>
+  <script defer src="status.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#main"><span class="brand-icon" aria-hidden="true">⌘</span><span>System Atlas<small>NETWORK & SYSTEMS · OWNER ONLY</small></span></a>
+    <div class="top-actions"><span class="offline"><span aria-hidden="true">●</span> <span id="status-indicator">Live status · read only</span></span><button id="help-button">Quick guide <span aria-hidden="true">↗</span></button></div>
+  </header>
+  <main id="main">
+    <section class="intro">
+      <div><p class="eyebrow">MAP THE PARTS. UNDERSTAND THE WHOLE.</p><h1>Your network, clearly mapped.</h1><p class="subheading">Explore programs, services and their recorded endpoints. Filter by area, then select a component to follow its links.</p></div>
+      <div class="snapshot"><span class="snapshot-label">EVIDENCE SNAPSHOT</span><strong>21 Oct 2026</strong><span>Owner snapshot · coverage gaps recorded</span></div>
+    </section>
+    <section class="live-panel" aria-label="Live status">
+      <div><p id="live-sources">Live observations update separately from the dated inventory. Running, healthy and reachable are different checks.</p></div>
+      
+    </section>
+    <section class="workspace" aria-label="Interactive network explorer">
+      <aside class="library">
+        <div class="panel-heading"><h2>Explore</h2><span id="view-badge" class="tiny-badge">2D MAP</span></div>
+        <label for="view-mode">View</label>
+        <select id="view-mode"><option value="2d">2D network</option><option value="3d" selected>3D network overview</option></select>
+        <label for="dataset">Map</label>
+        <select id="dataset"><option value="learning" selected>Learning pipeline · fixtures</option><option value="devops">Fictional component catalog</option></select>
+        <div id="area-controls"><label for="area">Area</label><select id="area"><option value="all">All scopes</option><option>Overview</option><option>Hardware</option><option>Home LAN</option><option>Tailscale</option><option>Catalog endpoints</option><option>Containers</option><option>Runtime networks</option><option>Host services</option><option>Installed applications</option><option>Workspaces</option><option>Operations</option><option>Infrastructure</option><option>Engineering</option><option>Game Operations</option><option>Administration</option><option>Local Tools</option></select></div>
+        <label for="search">Find a component</label>
+        <input id="search" type="search" placeholder="Try Grafana, AI, games…" autocomplete="off" maxlength="100">
+        <div class="filter-row"><div><label for="type">Component</label><select id="type"><option value="all">All types</option><option value="application">Applications</option><option value="model">Models</option><option value="database">Databases</option><option value="stage">Pipeline stages</option><option value="program">Indexed programs</option><option value="endpoint">URL endpoints</option><option value="host">Hosts</option><option value="hardware">Hardware components</option><option value="device">Device identities</option><option value="network">Networks</option><option value="container">Containers</option><option value="service">Host services</option></select></div><div><label for="state">Evidence</label><select id="state"><option value="all">All states</option><option value="observed">Dated observation</option><option value="planned">Planned / illustrative</option><option value="unknown">Unknown</option></select></div></div>
+        <label for="edge-type">Connection</label><select id="edge-type"><option value="all">All connections</option><option value="dependency">Dependency</option><option value="data-flow">Data flow</option><option value="evidence">Evidence / checks</option><option value="catalog-route">Catalog URL references</option><option value="contains">Hardware metadata</option><option value="attached">Network attachments</option><option value="neighbor">LAN neighbors</option><option value="membership">Recorded membership</option><option value="name-match">Exact DNS name matches</option><option value="hosts">Engine / container</option><option value="declared-dependency">Declared dependencies</option><option value="defined-on">Software definitions</option><option value="inventory-layer">Inventory layers</option></select>
+        <label for="connection-scope">Draw connections</label><select id="connection-scope"><option value="selected" selected>Selected component only</option><option value="all">All visible connections</option><option value="hidden">Hide connections</option></select><p class="library-note compact">Select an endpoint to see every catalog entry using that address.</p>
+        <div class="list-heading"><h3>Components</h3><span id="node-count"></span></div>
+        <div id="component-list" class="component-list" aria-label="Component selection"></div>
+        <button id="focus-selection" class="subtle-button">Focus selected neighborhood</button>
+        <button id="clear-filters" class="subtle-button">Clear filters</button>
+        <p class="library-note">A map of approved metadata.<br>Nothing here opens your filesystem.</p>
+      </aside>
+      <section class="map-panel" aria-label="Network graph">
+        <div class="map-heading"><div><p class="eyebrow" id="origin-label">ILLUSTRATIVE FIXTURES</p><h2 id="map-title">Learning pipeline</h2></div><span id="connection-count" class="muted"></span></div>
+        <p id="dataset-summary" class="map-summary"></p>
+        <div id="camera-controls" class="camera-controls" hidden aria-label="3D overview camera">
+          <span class="camera-note" id="camera-note">Depth groups component types · cards and labels spaced for readability</span>
+          <div class="camera-buttons"><button id="rotate-left" aria-label="Rotate left">↶</button><button id="rotate-right" aria-label="Rotate right">↷</button><button id="tilt-up" aria-label="Tilt up">Tilt −</button><button id="tilt-down" aria-label="Tilt down">Tilt +</button><button id="reset-camera">Reset camera</button><output id="camera-position" aria-live="polite"></output></div>
+        </div>
+        <div class="canvas-wrap">
+          <svg id="graph" viewBox="0 0 1280 740" role="group" aria-label="Interactive component network. Drag nodes to arrange them. Drag empty space to pan. Use zoom buttons or mouse wheel.">
+            <defs>
+              <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#2a3544"/></pattern>
+              <marker id="arrow-contains" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#7cb9f2"/></marker><marker id="arrow-attached" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#7cb9f2"/></marker><marker id="arrow-neighbor" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#7cb9f2"/></marker><marker id="arrow-membership" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#7cb9f2"/></marker><marker id="arrow-name-match" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#7cb9f2"/></marker><marker id="arrow-hosts" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#7cb9f2"/></marker><marker id="arrow-declared-dependency" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#7cb9f2"/></marker><marker id="arrow-defined-on" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#7cb9f2"/></marker><marker id="arrow-inventory-layer" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#7cb9f2"/></marker>
+              <marker id="arrow-catalog-route" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#7cb9f2"/></marker>
+              <marker id="arrow-data-flow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#61d8be"/></marker>
+              <marker id="arrow-dependency" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#e7ba71"/></marker>
+              <marker id="arrow-evidence" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#b4a4ef"/></marker>
+            </defs>
+            <rect class="graph-background" width="1280" height="740" fill="url(#dots)"/>
+            <g id="viewport"><g id="edges"></g><g id="nodes"></g></g>
+          </svg>
+          <div id="empty-state" class="empty-state" hidden>No matching components.<br><small>Try another search or clear the filters.</small></div>
+          <div class="map-tools" aria-label="Graph controls"><button id="zoom-out" aria-label="Zoom out">−</button><span id="zoom-level">100%</span><button id="zoom-in" aria-label="Zoom in">+</button><button id="fit" aria-label="Fit graph to view">Fit</button><button id="reset-layout">Reset layout</button></div>
+        </div>
+        <div class="legend"><span><i class="legend-line catalog-route"></i> Catalog URL reference</span><span><i class="legend-line data-flow"></i> Data flow</span><span><i class="legend-line dependency"></i> Dependency</span><span><i class="legend-line evidence"></i> Evidence</span><span id="interaction-hint" class="drag-hint">Drag nodes · drag background to pan · scroll to zoom</span></div>
+        <p class="map-footnote">Connections have distinct evidence: catalog URL, hardware containment, neighbor cache, configured attachment or declared dependency. They do not prove traffic, cabling, remote hardware or application health.</p>
+      </section>
+      <aside class="details" aria-label="Selected component details">
+        <div class="panel-heading"><h2>Component details</h2><span aria-hidden="true">↗</span></div>
+        <div id="details-content" aria-live="polite"></div>
+      </aside>
+    </section>
+    <footer><span>EDUCATIONAL SOURCE REVIEW</span><p>Fictional examples only. No owner inventory, live collector or account data is included.</p></footer>
+  </main>
+  <dialog id="help-dialog"><div class="dialog-heading"><p class="eyebrow">LEARN THE MAP</p><button id="close-help" aria-label="Close guide">×</button></div><h2>Explore the fictional components.</h2><p>Search and filter, select a component, drag nodes in 2D, orbit in 3D and use Fit to frame the map. All records are illustrative or explicitly fictional catalog entries; none describes a real device or live health. The guide and language examples run separately.</p></dialog>
+  <noscript>This offline viewer needs JavaScript enabled to draw its fixed network graph.</noscript>
+</body>
+</html>
