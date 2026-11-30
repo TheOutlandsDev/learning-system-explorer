@@ -5,6 +5,11 @@
   "self_excluded": true,
   "files": [
     {
+      "path": ".github/workflows/ci.yml",
+      "bytes": 866,
+      "sha256": "7edf2c892e6450173f165fe41338515841b5a2c5c67e1f813041f623276cf73e"
+    },
+    {
       "path": ".gitignore",
       "bytes": 66,
       "sha256": "f79ae855e20c02e5f11752d9f80bb752eb90487f534c1608262cc02637395e59"
